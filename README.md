@@ -2,7 +2,7 @@
 
 潁川堂・廣東蕉嶺金沙鄉靄嶺。網頁版：https://jekyllchung.github.io/Chung-family-tree/
 
-- `index.html` 首頁
+- `index.html` 首頁（圍龍屋；字型子集在 `fonts/`，改首頁文字後要重做）
 - `mobile.html` 手機版族譜
 - `tree.html` 完整樹狀圖
 - `guide.html` 源流導讀

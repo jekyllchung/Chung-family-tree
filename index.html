@@ -1,21 +1,53 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>鍾氏族譜（芳潤公後裔）</title>
+<title>鍾氏族譜</title>
+<meta name="description" content="潁川堂鍾氏族譜，廣東蕉嶺金沙鄉靄嶺，芳潤公後裔">
 <style>
-body{margin:0;font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:#faf7f2;color:#222}
-.wrap{max-width:560px;margin:0 auto;padding:36px 18px}
-h1{color:#7b3f00;font-size:26px;margin:0 0 6px}
-p.sub{color:#8a6d4b;margin:0 0 26px}
-a.card{display:block;background:#fff;border:1px solid #e5dccf;border-left:6px solid #b5651d;border-radius:10px;padding:16px 18px;margin:12px 0;text-decoration:none;color:#222}
-a.card b{font-size:18px;color:#7b3f00}
-a.card span{display:block;color:#666;font-size:14px;margin-top:4px}
-footer{color:#999;font-size:12px;margin-top:30px}
-</style></head><body><div class="wrap">
-<h1>鍾氏族譜</h1>
-<p class="sub">潁川堂・廣東蕉嶺金沙鄉靄嶺・芳潤公後裔</p>
-<a class="card" href="mobile.html"><b>手機版族譜</b><span>一次看一個人，點祖先、子女往上往下走</span></a>
-<a class="card" href="tree.html"><b>完整樹狀圖</b><span>適合電腦，可縮放、搜尋、點人看資料</span></a>
-<a class="card" href="guide.html"><b>源流導讀</b><span>參考資料的導讀，以及與靄嶺德重公派的關係</span></a>
-<footer>資料來源：《鍾氏大宗譜》世系篇與家族口述。內容仍在整理中，標示「待確認」者尚待查證。</footer>
-</div></body></html>
+@font-face{font-family:Song;src:url(fonts/home.woff2) format('woff2');font-weight:200 900;font-display:swap}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;line-height:1.75;font-size:17px}img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}ol,ul{list-style:none}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
+
+body{background:#f4f0e6;color:#26282b;font-family:Song,"Songti TC","PMingLiU",serif;color-scheme:light}
+header{background:#c79a63;}
+.hero{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,5fr) 7fr;gap:clamp(20px,4vw,64px);align-items:center;padding:clamp(20px,3vw,40px) max(4vw,18px)}
+svg{width:100%;height:auto;max-height:calc(100svh - 40px);display:block}
+h1{font-weight:900;font-size:clamp(46px,7vw,88px);line-height:1.1;letter-spacing:.02em}
+.hero p{font-size:19px;font-weight:600;margin:.7em 0 1.4em}.hero p b{display:block;font-size:26px;font-weight:900}
+.nav{display:grid;gap:10px}.nav a{display:block;background:#33383d;color:#fff;text-decoration:none;padding:13px 20px;border-bottom:5px solid #1b1e21}
+.nav a:hover{background:#b5202d;border-color:#7d101a}.nav b{font-size:22px;font-weight:700}.nav span{display:block;font-size:15px;color:#e3e3df}
+.lt{fill:#59616a}.dk{fill:#3d444b}.tl{stroke:#262b30;stroke-width:1.3;opacity:.55}.ridge{stroke:#c9c6bd;stroke-width:6;fill:none}
+.r text{text-anchor:middle;fill:#fff;font-weight:900;paint-order:stroke;stroke:#272c31;stroke-width:9px;stroke-linejoin:round}.r .n{font-size:35px}.r .g{font-size:22px;font-weight:600}.r .hall{font-size:44px}
+.r:hover .lt,.r:focus .lt{fill:#c22b38}.r:hover .dk,.r:focus .dk{fill:#9c1b27}
+section{padding-block:clamp(40px,6vw,76px)}h2{font-weight:900;font-size:clamp(30px,4vw,44px);line-height:1.2;margin-bottom:.6em}
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));column-gap:32px}
+.ppl a{display:grid;grid-template-columns:4.6em 1fr;column-gap:12px;text-decoration:none;padding:14px 0;border-top:2px solid #33383d}.ppl a:hover b{color:#b5202d}
+.ppl i{font-style:normal;grid-row:1/4;font-weight:600;padding-top:6px}.ppl b{font-size:28px;font-weight:900;line-height:1.35}.ppl span{display:none}.ppl strong{font-size:18px}.ppl em{font-style:normal;color:#555}
+.house{background:#33383d;color:#fff;padding:0;display:grid;grid-template-columns:3fr 2fr}.house img{width:100%;height:100%;max-height:560px;object-fit:cover}.house div{padding:clamp(24px,4vw,60px);align-self:center}
+footer{padding-block:28px;font-size:15px;color:#555}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.house{grid-template-columns:1fr}.r .n{font-size:42px}.r .g{font-size:25px}}
+
+</style></head><body>
+<header><div class="hero"><div><h1>鍾氏族譜</h1><p><b>潁川堂</b>廣東蕉嶺金沙鄉靄嶺　芳潤公後裔</p><nav class="nav"><a href="mobile.html"><b>手機版族譜</b><span>一次看一個人，往上找祖先，往下找子女</span></a><a href="tree.html"><b>完整樹狀圖</b><span>適合電腦，可縮放、搜尋，點人看資料</span></a><a href="guide.html"><b>源流導讀</b><span>靄嶺鍾氏從哪裡來，參考資料怎麼讀</span></a></nav></div><svg viewBox="90 60 820 830" role="img" aria-label="圍龍屋平面圖，每一段屋頂是一代人">
+<defs><pattern id="h" width="10" height="9" patternUnits="userSpaceOnUse"><path d="M0 8.5h10" class="tl"/></pattern><pattern id="v" width="9" height="10" patternUnits="userSpaceOnUse"><path d="M8.5 0v10" class="tl"/></pattern></defs>
+<path d="M162 790V442A350 350 0 0 1 862 442V790z" fill="#0003"/>
+<path d="M265 767V430A235 235 0 0 1 735 430V767z" fill="#d9b98c"/>
+<path d="M300 400A200 200 0 0 1 700 400z" fill="#6f7f45"/><path d="M340 392A160 160 0 0 1 660 392z" fill="#83944f"/>
+<a href="tree.html#P001" class="r"><title>十六世 芳潤，國子監生</title><rect x="150" y="602" width="115" height="165" class="dk"/><rect x="150" y="602" width="57" height="165" class="lt"/><rect x="150" y="602" width="115" height="165" fill="url(#h)"/><path d="M207 602v165" class="ridge"/><text x="207" y="676" class="n">芳潤</text><text x="207" y="704" class="g">十六世</text></a><a href="tree.html#P002" class="r"><title>十七世 琅，1792 年舉人</title><rect x="150" y="433" width="115" height="165" class="dk"/><rect x="150" y="433" width="57" height="165" class="lt"/><rect x="150" y="433" width="115" height="165" fill="url(#h)"/><path d="M207 433v165" class="ridge"/><text x="207" y="508" class="n">琅</text><text x="207" y="536" class="g">十七世</text></a><a href="tree.html#P004" class="r"><title>十八世 李期，1810 年舉人</title><path d="M150.0 430.0A350 350 0 0 1 322.0 128.7L351.2 178.2A292.5 292.5 0 0 0 207.5 430.0z" class="lt"/><path d="M207.5 430.0A292.5 292.5 0 0 1 351.2 178.2L380.5 227.7A235 235 0 0 0 265.0 430.0z" class="dk"/><path d="M265.0 430.0L150.0 430.0" class="tl"/><path d="M265.3 418.9L150.4 413.5" class="tl"/><path d="M266.0 407.9L151.6 397.0" class="tl"/><path d="M267.3 396.9L153.5 380.7" class="tl"/><path d="M269.2 385.9L156.2 364.4" class="tl"/><path d="M271.5 375.1L159.7 348.3" class="tl"/><path d="M274.3 364.4L163.9 332.3" class="tl"/><path d="M277.7 353.8L168.9 316.6" class="tl"/><path d="M281.5 343.5L174.6 301.1" class="tl"/><path d="M285.8 333.3L181.0 285.9" class="tl"/><path d="M290.6 323.3L188.2 271.0" class="tl"/><path d="M295.9 313.5L196.0 256.5" class="tl"/><path d="M301.6 304.0L204.5 242.4" class="tl"/><path d="M307.8 294.8L213.7 228.7" class="tl"/><path d="M314.4 285.9L223.5 215.4" class="tl"/><path d="M321.4 277.3L233.9 202.6" class="tl"/><path d="M328.7 269.1L244.9 190.3" class="tl"/><path d="M336.5 261.2L256.5 178.6" class="tl"/><path d="M344.7 253.7L268.6 167.4" class="tl"/><path d="M353.1 246.5L281.3 156.8" class="tl"/><path d="M362.0 239.8L294.4 146.8" class="tl"/><path d="M371.1 233.5L308.0 137.4" class="tl"/><path d="M380.5 227.7L322.0 128.7" class="tl"/><path d="M207.5 430.0A292.5 292.5 0 0 1 351.2 178.2" class="ridge"/><text x="246" y="277" class="n">李期</text><text x="246" y="305" class="g">十八世</text></a><a href="tree.html#P005" class="r"><title>十九世 孟鴻，1856 年進士</title><path d="M325.0 126.9A350 350 0 0 1 675.0 126.9L646.2 176.7A292.5 292.5 0 0 0 353.8 176.7z" class="lt"/><path d="M353.8 176.7A292.5 292.5 0 0 1 646.2 176.7L617.5 226.5A235 235 0 0 0 382.5 226.5z" class="dk"/><path d="M382.5 226.5L325.0 126.9" class="tl"/><path d="M392.3 221.1L339.6 118.9" class="tl"/><path d="M402.4 216.2L354.6 111.6" class="tl"/><path d="M412.7 211.8L369.9 105.1" class="tl"/><path d="M423.1 207.9L385.5 99.2" class="tl"/><path d="M433.8 204.5L401.4 94.2" class="tl"/><path d="M444.6 201.6L417.5 89.9" class="tl"/><path d="M455.5 199.2L433.8 86.3" class="tl"/><path d="M466.6 197.4L450.2 83.6" class="tl"/><path d="M477.7 196.1L466.7 81.6" class="tl"/><path d="M488.8 195.3L483.3 80.4" class="tl"/><path d="M500.0 195.0L500.0 80.0" class="tl"/><path d="M511.2 195.3L516.7 80.4" class="tl"/><path d="M522.3 196.1L533.3 81.6" class="tl"/><path d="M533.4 197.4L549.8 83.6" class="tl"/><path d="M544.5 199.2L566.2 86.3" class="tl"/><path d="M555.4 201.6L582.5 89.9" class="tl"/><path d="M566.2 204.5L598.6 94.2" class="tl"/><path d="M576.9 207.9L614.5 99.2" class="tl"/><path d="M587.3 211.8L630.1 105.1" class="tl"/><path d="M597.6 216.2L645.4 111.6" class="tl"/><path d="M607.7 221.1L660.4 118.9" class="tl"/><path d="M617.5 226.5L675.0 126.9" class="tl"/><path d="M353.8 176.7A292.5 292.5 0 0 1 646.2 176.7" class="ridge"/><text x="500" y="130" class="n">孟鴻</text><text x="500" y="158" class="g">十九世</text></a><a href="tree.html#P013" class="r"><title>二十世 文南，駐舊金山總領事</title><path d="M678.0 128.7A350 350 0 0 1 850.0 430.0L792.5 430.0A292.5 292.5 0 0 0 648.8 178.2z" class="dk"/><path d="M648.8 178.2A292.5 292.5 0 0 1 792.5 430.0L735.0 430.0A235 235 0 0 0 619.5 227.7z" class="lt"/><path d="M619.5 227.7L678.0 128.7" class="tl"/><path d="M628.9 233.5L692.0 137.4" class="tl"/><path d="M638.0 239.8L705.6 146.8" class="tl"/><path d="M646.9 246.5L718.7 156.8" class="tl"/><path d="M655.3 253.7L731.4 167.4" class="tl"/><path d="M663.5 261.2L743.5 178.6" class="tl"/><path d="M671.3 269.1L755.1 190.3" class="tl"/><path d="M678.6 277.3L766.1 202.6" class="tl"/><path d="M685.6 285.9L776.5 215.4" class="tl"/><path d="M692.2 294.8L786.3 228.7" class="tl"/><path d="M698.4 304.0L795.5 242.4" class="tl"/><path d="M704.1 313.5L804.0 256.5" class="tl"/><path d="M709.4 323.3L811.8 271.0" class="tl"/><path d="M714.2 333.3L819.0 285.9" class="tl"/><path d="M718.5 343.5L825.4 301.1" class="tl"/><path d="M722.3 353.8L831.1 316.6" class="tl"/><path d="M725.7 364.4L836.1 332.3" class="tl"/><path d="M728.5 375.1L840.3 348.3" class="tl"/><path d="M730.8 385.9L843.8 364.4" class="tl"/><path d="M732.7 396.9L846.5 380.7" class="tl"/><path d="M734.0 407.9L848.4 397.0" class="tl"/><path d="M734.7 418.9L849.6 413.5" class="tl"/><path d="M735.0 430.0L850.0 430.0" class="tl"/><path d="M648.8 178.2A292.5 292.5 0 0 1 792.5 430.0" class="ridge"/><text x="754" y="277" class="n">文南</text><text x="754" y="305" class="g">二十世</text></a><a href="tree.html#P111" class="r"><title>二十一世 永祥，1883 年武進士</title><rect x="735" y="433" width="115" height="165" class="dk"/><rect x="735" y="433" width="57" height="165" class="lt"/><rect x="735" y="433" width="115" height="165" fill="url(#h)"/><path d="M792 433v165" class="ridge"/><text x="792" y="508" class="n">永祥</text><text x="792" y="536" class="g">二十一世</text></a><a href="tree.html#P114" class="r"><title>二十二世 介民，國大代表</title><rect x="735" y="602" width="115" height="165" class="dk"/><rect x="735" y="602" width="57" height="165" class="lt"/><rect x="735" y="602" width="115" height="165" fill="url(#h)"/><path d="M792 602v165" class="ridge"/><text x="792" y="676" class="n">介民</text><text x="792" y="704" class="g">二十二世</text></a>
+<a href="tree.html" class="r"><title>完整樹狀圖</title><rect x="308" y="428" width="400" height="332" fill="#0003"/><rect x="300" y="420" width="400" height="330" fill="#cdb389"/>
+<path d="M300 500h110v110H300zM590 500h110v110H590z" class="dk"/><path d="M300 420h400v55.0h-400z" class="lt"/><path d="M300 475.0h400v55.0h-400z" class="dk"/><rect x="300" y="420" width="400" height="110" fill="url(#v)"/><path d="M296 475.0h408" class="ridge"/><path d="M300 590h400v75.0h-400z" class="lt"/><path d="M300 665.0h400v75.0h-400z" class="dk"/><rect x="300" y="590" width="400" height="150" fill="url(#v)"/><path d="M296 665.0h408" class="ridge"/>
+<rect x="430" y="538" width="140" height="44" fill="#ece5d6"/><text x="500" y="462" class="hall">潁川堂</text><text x="500" y="655" class="hall">榮祿第</text></a>
+<rect x="150" y="767" width="700" height="26" fill="#f4f0e6"/><path d="M455 750h90v43h-90z" class="lt"/><path d="M468 767h64v26h-64z" fill="#b5202d"/><path d="M190 772h36v21h-36zM774 772h36v21h-36z" fill="#b5202d"/>
+<g fill="#7d8f48"><rect x="150" y="838" width="150" height="40"/><rect x="315" y="838" width="110" height="40"/><rect x="575" y="838" width="130" height="40"/><rect x="720" y="838" width="130" height="40"/></g><g stroke="#5f7034" stroke-width="3"><path d="M150 851h150M150 865h150M315 851h110M315 865h110M575 851h130M575 865h130M720 851h130M720 865h130"/></g></svg></div></header>
+<section><div class="in"><h2>一段屋頂，一代人</h2><ol class="ppl"><li><a href="tree.html#P001"><i>十六世</i><b>芳潤</b><span>字玉成</span><strong>國子監生</strong><em>本支族譜由他排起</em></a></li><li><a href="tree.html#P002"><i>十七世</i><b>琅</b><span>譜名元明</span><strong>1792 年舉人</strong><em>博羅縣教諭</em></a></li><li><a href="tree.html#P004"><i>十八世</i><b>李期</b><span>字仙根</span><strong>1810 年舉人</strong><em>電白縣教諭</em></a></li><li><a href="tree.html#P005"><i>十九世</i><b>孟鴻</b><span>字遇賓</span><strong>1856 年進士</strong><em>監察御史，人稱「鐵筆御史」</em></a></li><li><a href="tree.html#P013"><i>二十世</i><b>文南</b><span>名寶僖</span><strong>駐舊金山總領事</strong><em>1897 至 1906 年先後駐紐約、舊金山</em></a></li><li><a href="tree.html#P111"><i>二十一世</i><b>永祥</b><span>字殿臣</span><strong>1883 年武進士</strong><em>光緒九年癸未科</em></a></li><li><a href="tree.html#P114"><i>二十二世</i><b>介民</b><span>字建閎</span><strong>國大代表</strong><em>東北大學教授，1947 年當選</em></a></li></ol></div></section>
+<section class="house"><img src="evidence/榮祿第_空拍1.jpg" alt="榮祿第空拍"><div><h2>榮祿第</h2><p>靄嶺村的鍾家老屋，是一座圍龍屋：中間是廳堂，後面的屋子彎成馬蹄形把它圍起來。上方的圖就是照著它畫的。</p><p>文南公卸任舊金山總領事後，回到這裡定居。</p></div></section>
+<footer><div class="in">資料來源：《鍾氏大宗譜》世系篇、家族口述與公開史料。內容仍在整理中，標示「待確認」者尚待查證。</div></footer>
+<script>
+// 手機上點人物，改開手機版族譜
+if (matchMedia('(max-width:760px)').matches)
+  document.querySelectorAll('a[href*="tree.html#"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace('tree.html#', 'mobile.html#')));
+</script>
+</body></html>

@@ -25,5 +25,5 @@ h2{font:700 clamp(32px,4.4vw,46px)/1.2 KaiB,"Noto Serif TC","Songti TC","PMingLi
 .contact{background:var(--cloth);background-image:var(--weave);color:#fff;padding-block:clamp(36px,5vw,64px) 28px}
 .contact .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 .contact dl{margin:20px 0 0}.contact dt{font-size:16px;color:#dbe5ee}.contact dd{margin:0 0 14px;font-size:clamp(20px,2.6vw,27px);font-weight:700;overflow-wrap:anywhere;line-height:1.5}
-.foot{font-size:15px;color:#dbe5ee;margin-top:36px;padding-top:18px;border-top:1px solid #a9bccd}
+.foot{font-size:15px;color:#dbe5ee;margin-top:36px;padding-top:18px;border-top:1px solid #a9bccd}.thx{font-size:17px;margin-top:8px}
 @media(max-width:760px){.contact .g{grid-template-columns:1fr}.contact .slips{order:1}}
